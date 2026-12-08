@@ -89,16 +89,22 @@ class Graph():
         # cmp_to_key requires a negative number for less than
         return -1 if self.is_connected(node1, node2) else 1
     
-    def dfs(self, start_node):
+    def _traversal(self, start_node, depth_first = True):
         visited = {start_node}
         stack = [start_node]
         while stack:
-            v = stack.pop()
+            v = stack.pop() if depth_first else stack.pop(0)
             for w in self._graph.get(v, ()):
                 if w not in visited:
                     visited.add(w)
                     stack.append(w)
         return visited
+
+    def dfs(self, start_node):
+        return self._traversal(start_node)
+    
+    def bfs(self, start_node):
+        return self._traversal(start_node, False)
     
     def find_connected_components(self):
         """
