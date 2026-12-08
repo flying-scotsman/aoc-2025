@@ -1,4 +1,4 @@
-from helpers import get_input
+from aoc_helpers import get_input
 
 def get_enclosing_space(red_tiles: list):
     r_lo, r_hi, c_lo, c_hi = len(red_tiles), 0, len(red_tiles), 0

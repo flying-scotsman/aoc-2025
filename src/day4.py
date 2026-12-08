@@ -1,4 +1,4 @@
-from helpers import Grid
+from aoc_helpers import Grid
 
 def get_reachable_rolls(grid: Grid):
     # Brute force is to check every single cell individually and accrue the list of valid positions this way

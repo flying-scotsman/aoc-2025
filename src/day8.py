@@ -1,5 +1,5 @@
 # Feels like a graph problem. I think I have to compute the distance between all junction boxes pairwise, this is expensive.
-from helpers import get_input, Graph
+from aoc_helpers import get_input, Graph
 import math
 
 def euclidean_distance(a, b):

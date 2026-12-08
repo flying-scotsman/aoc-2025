@@ -1,4 +1,4 @@
-from helpers import Grid
+from aoc_helpers import Grid
 from functools import cache
 
 def find_starting_cell(grid: Grid):

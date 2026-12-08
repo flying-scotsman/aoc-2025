@@ -1,5 +1,15 @@
 from collections import defaultdict
 
+__all__ = [
+    "Graph",
+    "Grid",
+    "get_input",
+    "get_nested_lists",
+    "get_two_lists",
+    "get_two_sections",
+    "measure_runtime",
+]
+
 def measure_runtime(fn):
     from time import time
     def wrapper(*args, **kwargs):
@@ -132,6 +142,8 @@ class Grid():
         self._grid = grid
 
     def __getitem__(self, position):
+        if not isinstance(position, tuple):
+            return self._grid[position]
         try:
             # Remember that -1 means last element in Python! 
             return self._grid[position[0]][position[1]]

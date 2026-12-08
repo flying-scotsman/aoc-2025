@@ -1,4 +1,4 @@
-from helpers import get_two_sections
+from aoc_helpers import get_two_sections
 import sys
 
 def parse_ranges(ranges: list):
